@@ -1,0 +1,11 @@
+description: "Fork of vbatts/git-validation: validate the commits of a range in CI (DCO, subject length, dangling whitespace, a message regexp), with a range that cannot be resolved failing the run. Signed binaries."
+topics:
+  - ci
+  - cli
+  - commit-validation
+  - commits
+  - dco
+  - fork
+  - git
+  - go
+  - golang
